@@ -13,5 +13,8 @@
 <meta name="description" content="{{ . }}">
 {{- end }}
 <link rel="canonical" href="{{ .Permalink }}">
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

@@ -6,6 +6,7 @@ enableRobotsTXT = true
 ignoreLogs = ['warning-goldmark-raw-html']
 [params]
   description = "丁子元的技术博客，记录 WSL、Docker、CUDA、Typst 等开发工具的使用与排错经验。"
+  googleSiteVerification = "CGVf7BqYsp4DVMpKSj0G7UHJtc3On7lPHSKrFN0K0HU"
 [markup]
   [markup.highlight]
     noClasses = false
