@@ -13,4 +13,4 @@ ignoreLogs = ['warning-goldmark-raw-html']
 relativeURLs = true
 canonifyURLs = true
 [outputs]
-home = ["HTML", "JSON", "RSS"]
+home = ["HTML", "JSON", "RSS"]
