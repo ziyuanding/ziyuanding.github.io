@@ -12,7 +12,7 @@
   {{/* expose the computed comments issue id as a simple var to avoid nested-quote parsing in JS */}}
   {{ $commentsID := $scratch.Get "comments_issue_id" }}
 
-  {{ range $i, $issue := $p.Site.Data.entry_issues }}
+  {{ range $i, $issue := hugo.Data.entry_issues }}
     {{ if eq $issue.page_title $p.Title }}
       {{ if $issue.comments_issue }}
         {{ $scratch.Set "comments_issue" true }}

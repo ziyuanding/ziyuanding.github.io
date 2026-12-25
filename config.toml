@@ -1,4 +1,4 @@
-languageCode = "zh-cn"
+locale = "zh-cn"
 baseURL = "https://ziyuanding.github.io/"
 title = "丁子元的博客"
 theme = "theme_sphere_hugo"
@@ -13,4 +13,4 @@ ignoreLogs = ['warning-goldmark-raw-html']
 relativeURLs = true
 canonifyURLs = true
 [outputs]
-home = ["HTML", "JSON", "RSS"]
+home = ["HTML", "JSON", "RSS"]

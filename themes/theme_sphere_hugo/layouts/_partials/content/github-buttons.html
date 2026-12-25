@@ -14,7 +14,7 @@
     </a>
 
     <!-- How it works: check in `_data/entry_issues.yml` for an instance where page_title equals the current page title -->
-    {{ range $i, $issue := $p.Site.Data.entry_issues }}
+    {{ range $i, $issue := hugo.Data.entry_issues }}
       {{ if eq $p.Title $issue.page_title }}
         {{ if $issue.edit_issue }}
           {{ $scratch.Set "edit_issue" true }}
@@ -35,7 +35,7 @@
     </a>
     {{ end }}
     {{ if ne $p.Layout "page" }}
-    {{ range $i, $issue := $p.Site.Data.entry_issues }}
+    {{ range $i, $issue := hugo.Data.entry_issues }}
       {{ if eq $issue.page_title $p.Title }}
         {{ if $issue.comments_issue }}
           {{ $scratch.Set "comments_issue" true }}
