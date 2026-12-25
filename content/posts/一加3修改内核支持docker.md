@@ -1,6 +1,7 @@
 ---
 title: "一加3修改内核支持docker"
 date: 2024-11-21
+description: "为一加3的 LineageOS 18.1 编译并刷入支持 Docker 的内核，包括刷入 TWRP、修改内核配置、替换 boot.img，以及在 Termux 里运行 Docker 的配置。"
 ---
 
 成品 `boot.img` 见 https://github.com/ziyuanding/oneplus3_kernel_with_docker_support

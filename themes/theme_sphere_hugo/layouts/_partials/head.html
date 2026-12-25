@@ -1,5 +1,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+{{- $desc := site.Params.description }}
+{{- if not .IsHome }}
+  {{- with .Description }}
+    {{- $desc = . }}
+  {{- else with .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+    {{- $desc = . | truncate 150 }}
+  {{- end }}
+{{- end }}
+{{- with $desc }}
+<meta name="description" content="{{ . }}">
+{{- end }}
+<link rel="canonical" href="{{ .Permalink }}">
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

@@ -1,6 +1,7 @@
 ---
 title: "About"
 date: 2025-10-10
+description: "关于丁子元和这个博客。"
 draft: false
 ---
 # About Me

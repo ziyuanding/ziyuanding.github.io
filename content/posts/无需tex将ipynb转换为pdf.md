@@ -1,6 +1,7 @@
 ---
 title:  无需tex, 将ipynb转换为pdf
 date: 2024-04-01
+description: "一个 PowerShell 脚本，用 nbconvert、Pandoc 和 Typst 将 Jupyter Notebook（ipynb）转换为 PDF，无需安装 TeX。"
 ---
 
 ```powershell

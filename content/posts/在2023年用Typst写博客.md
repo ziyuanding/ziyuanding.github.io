@@ -1,6 +1,7 @@
 ---
 title: 在2023年用Typst写博客
 date: 2023-11-24
+description: "介绍 2023 年用 Typst 写博客的三种办法：用 Pandoc 将 typ 文件转换为 HTML、用 Typst.ts 在浏览器里渲染成 SVG，以及等待 Typst 官方支持 HTML 导出。"
 ---
 
 ## Typst是什么

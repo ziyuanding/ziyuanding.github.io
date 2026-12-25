@@ -1,6 +1,7 @@
 ---
 title:  有没有必要手动安装CUDA
 date: 2024-04-22
+description: "比较手动安装 CUDA、PyTorch 自带 CUDA、conda 虚拟环境安装和 nvidia-container-toolkit 等方式的完整性与优缺点，帮你判断是否需要手动安装。"
 ---
 
 必须要有的东西是CUDA驱动和CUDA运行时。

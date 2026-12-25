@@ -1,6 +1,7 @@
 ---
 title: "在WSL里使用Zerotier但SSH无法连接SSH2_MSG_KEX_ECDH_REPLY"
 date: 2025-09-27
+description: "WSL2 之间通过 ZeroTier 进行 SSH 连接时，卡在 expecting SSH2_MSG_KEX_ECDH_REPLY，原因是 MTU 过大导致丢包。在双方 WSL 内调小 ZeroTier 网卡的 MTU 即可解决。"
 ---
 # Bug 调查文档：WSL 内 ZeroTier SSH 连接卡住问题
 

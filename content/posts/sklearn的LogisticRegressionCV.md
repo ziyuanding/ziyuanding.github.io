@@ -1,6 +1,7 @@
 ---
 title:  sklearn的LogisticRegressionCV
 date: 2024-04-08
+description: "sklearn 的 LogisticRegressionCV 默认使用热启动（warm-start），因此与逐个 C 值单独拟合的结果不同；改用 liblinear 求解器可以让两者一致，但速度更慢。"
 ---
 
 

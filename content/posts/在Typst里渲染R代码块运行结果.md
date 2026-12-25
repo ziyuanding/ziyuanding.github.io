@@ -1,6 +1,7 @@
 ---
 title: 在Typst里渲染R代码块运行结果
 date: 2023-11-29
+description: "knitr 尚未支持 typ 文件时，R 代码块输出的图片格式会出错。本文用一个 knitr plot hook 修复图片输出，在 Typst 里实现文学编程。"
 ---
 
 

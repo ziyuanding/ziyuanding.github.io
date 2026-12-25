@@ -1,6 +1,7 @@
 ---
 title:  在WinSCP里使用rsync
 date: 2024-12-21
+description: "在 Windows 上安装 cwRsync，解决 rsync 的 connection unexpectedly closed 报错，并通过 WinSCP 自定义命令一键用 rsync 下载远程文件夹。"
 ---
 
 rsync是一个好用的文件传输工具。对我来说，它比scp好的一点是，它可以解析远程机器中软链接里的内容，并在下载到本地时抹平了软链接。
